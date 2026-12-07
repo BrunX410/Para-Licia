@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#FFD1DC" />
+  <title>Para Alicia 💖</title>
+
+  <!-- Google Fonts: 'Dancing Script' para títulos románticos y 'Quicksand' para lectura -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Quicksand:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Fondo animado de corazones flotantes -->
+  <div class="floating-hearts" id="floatingHearts" aria-hidden="true"></div>
+  <!-- Lluvia de corazones y copos de nieve para Nuestro Rincón Secreto -->
+  <div class="sky-fall" id="skyFall" aria-hidden="true" hidden></div>
+
+  <!-- Decoración grande en extremos izquierdo y derecho (100vw x 100vh) -->
+  <div class="ambient-decor" id="ambientDecor" aria-hidden="true">
+    <!-- LADO IZQUIERDO ARRIBA: Ramo grande de flores pastel y estrellas -->
+    <svg class="kawaii-svg pos-left-top" viewBox="0 0 220 220">
+      <path d="M30 130 Q75 75 135 95 Q95 140 30 130 Z" fill="#C8E6C9" opacity="0.65" />
+      <path d="M85 25 Q130 70 110 135 Q65 95 85 25 Z" fill="#B9DFC1" opacity="0.55" />
+      <circle cx="72" cy="72" r="36" fill="#FFB3C6" opacity="0.88" />
+      <circle cx="56" cy="60" r="22" fill="#FFD1DC" />
+      <circle cx="122" cy="54" r="22" fill="#FFE4E1" />
+      <circle cx="122" cy="54" r="7" fill="#FF6B8B" opacity="0.7" />
+      <circle cx="54" cy="122" r="18" fill="#F4ECFF" />
+      <path d="M165 40 L170 54 L184 55 L173 64 L176 78 L165 70 L154 78 L157 64 L146 55 L160 54 Z" fill="#FFE082" opacity="0.9" />
+    </svg>
+
+    <!-- LADO IZQUIERDO CENTRO: Osito kawaii sosteniendo un corazón (~140px) -->
+    <svg class="kawaii-svg pos-left-mid" viewBox="0 0 150 150">
+      <circle cx="42" cy="40" r="18" fill="#E6C2A8" />
+      <circle cx="42" cy="40" r="10" fill="#FFD1DC" />
+      <circle cx="108" cy="40" r="18" fill="#E6C2A8" />
+      <circle cx="108" cy="40" r="10" fill="#FFD1DC" />
+      <ellipse cx="75" cy="78" rx="44" ry="40" fill="#F2D4BC" />
+      <ellipse cx="75" cy="88" rx="20" ry="15" fill="#FFF4EC" />
+      <circle cx="58" cy="70" r="5" fill="#5D4037" />
+      <circle cx="56.5" cy="68.5" r="1.8" fill="#FFFFFF" />
+      <circle cx="92" cy="70" r="5" fill="#5D4037" />
+      <circle cx="90.5" cy="68.5" r="1.8" fill="#FFFFFF" />
+      <ellipse cx="75" cy="83" rx="6" ry="4.5" fill="#8D6E63" />
+      <ellipse cx="47" cy="82" rx="8" ry="5" fill="#FFB3C6" opacity="0.75" />
+      <ellipse cx="103" cy="82" rx="8" ry="5" fill="#FFB3C6" opacity="0.75" />
+      <!-- Corazón sostenido -->
+      <path d="M75 138 C75 138 52 122 52 108 C52 100 59 95 66 95 C70 95 73 98 75 101 C77 98 80 95 84 95 C91 95 98 100 98 108 C98 122 75 138 75 138 Z" fill="#FF6B8B" opacity="0.9" />
+    </svg>
+
+    <!-- LADO IZQUIERDO ABAJO: Corazones pastel flotantes y destellos -->
+    <svg class="kawaii-svg pos-left-bot" viewBox="0 0 140 140">
+      <path d="M55 95 C55 95 20 71 20 47 C20 34 30 25 42 25 C49 25 53 29 55 34 C57 29 61 25 68 25 C80 25 90 34 90 47 C90 71 55 95 55 95 Z" fill="#FFB3C6" opacity="0.82" />
+      <path d="M100 118 C100 118 76 102 76 86 C76 77 83 71 91 71 C96 71 98 74 100 77 C102 74 104 71 109 71 C117 71 124 77 124 86 C124 102 100 118 100 118 Z" fill="#E8DBFA" opacity="0.9" />
+      <circle cx="108" cy="34" r="5" fill="#FFE082" opacity="0.9" />
+      <circle cx="28" cy="110" r="4" fill="#FF8FAB" opacity="0.75" />
+    </svg>
+
+    <!-- LADO DERECHO ARRIBA: Flores pastel, nubes suaves y estrellas -->
+    <svg class="kawaii-svg pos-right-top" viewBox="0 0 220 220">
+      <ellipse cx="110" cy="70" rx="70" ry="36" fill="#F4ECFF" opacity="0.85" />
+      <path d="M190 125 Q145 75 90 98 Q130 142 190 125 Z" fill="#C8E6C9" opacity="0.6" />
+      <circle cx="150" cy="74" r="36" fill="#FFC2D1" opacity="0.9" />
+      <circle cx="164" cy="62" r="20" fill="#FFE4E1" />
+      <circle cx="104" cy="60" r="18" fill="#FFD1DC" />
+      <path d="M52 38 L57 52 L71 53 L60 62 L63 76 L52 68 L41 76 L44 62 L33 53 L47 52 Z" fill="#FFE082" opacity="0.9" />
+    </svg>
+
+    <!-- LADO DERECHO CENTRO: Cochinito rosado muy tierno (~140px) -->
+    <svg class="kawaii-svg pos-right-mid" viewBox="0 0 160 150">
+      <ellipse cx="40" cy="42" rx="16" ry="20" transform="rotate(-22 40 42)" fill="#FFB3C6" />
+      <ellipse cx="41" cy="44" rx="9" ry="12" transform="rotate(-22 41 44)" fill="#FFE4EC" />
+      <ellipse cx="120" cy="42" rx="16" ry="20" transform="rotate(22 120 42)" fill="#FFB3C6" />
+      <ellipse cx="119" cy="44" rx="9" ry="12" transform="rotate(22 119 44)" fill="#FFE4EC" />
+      <ellipse cx="80" cy="84" rx="52" ry="45" fill="#FFD1DC" />
+      <circle cx="58" cy="74" r="5.5" fill="#5D4037" />
+      <circle cx="56.5" cy="72" r="2" fill="#FFFFFF" />
+      <circle cx="102" cy="74" r="5.5" fill="#5D4037" />
+      <circle cx="100.5" cy="72" r="2" fill="#FFFFFF" />
+      <ellipse cx="80" cy="90" rx="20" ry="14" fill="#FF9EB5" />
+      <circle cx="72" cy="90" r="3.5" fill="#FF6B8B" />
+      <circle cx="88" cy="90" r="3.5" fill="#FF6B8B" />
+      <ellipse cx="44" cy="88" rx="9" ry="5.5" fill="#FF8FAB" opacity="0.55" />
+      <ellipse cx="116" cy="88" rx="9" ry="5.5" fill="#FF8FAB" opacity="0.55" />
+      <path d="M72 108 Q80 114 88 108" fill="none" stroke="#FF6B8B" stroke-width="2.5" stroke-linecap="round" />
+    </svg>
+
+    <!-- LADO DERECHO ABAJO: Segundo osito tierno -->
+    <svg class="kawaii-svg pos-right-bot" viewBox="0 0 140 140">
+      <circle cx="38" cy="40" r="18" fill="#FFF0F5" />
+      <circle cx="38" cy="40" r="10" fill="#FFD1DC" />
+      <circle cx="102" cy="40" r="18" fill="#FFF0F5" />
+      <circle cx="102" cy="40" r="10" fill="#FFD1DC" />
+      <ellipse cx="70" cy="76" rx="44" ry="40" fill="#FFF9FA" />
+      <ellipse cx="70" cy="86" rx="20" ry="15" fill="#FFE4E1" />
+      <circle cx="53" cy="68" r="5" fill="#6D4C41" />
+      <circle cx="51.5" cy="66.5" r="1.8" fill="#FFFFFF" />
+      <circle cx="87" cy="68" r="5" fill="#6D4C41" />
+      <circle cx="85.5" cy="66.5" r="1.8" fill="#FFFFFF" />
+      <ellipse cx="70" cy="81" rx="6" ry="4.5" fill="#FF8FAB" />
+      <ellipse cx="42" cy="80" rx="8" ry="5" fill="#FFD1DC" opacity="0.85" />
+      <ellipse cx="98" cy="80" rx="8" ry="5" fill="#FFD1DC" opacity="0.85" />
+    </svg>
+  </div>
+
+  <!-- Contenedor principal tipo app móvil, centrado y adaptable a PC -->
+  <main class="app-shell">
+    <!-- =========================================================
+         PANTALLA 1: BLOQUEO CON PIN DE 4 DÍGITOS
+         ========================================================= -->
+    <section
+      id="lockScreen"
+      class="screen screen--active lock-screen"
+      aria-label="Pantalla de bloqueo"
+    >
+      <div class="lock-card">
+        <!-- Espacio superior para ilustración o foto romántica -->
+        <div class="lock-illustration" aria-hidden="true">
+          <div class="lock-illustration__ring">
+            <svg viewBox="0 0 120 120" class="lock-svg" role="img" aria-label="Ilustración romántica">
+              <defs>
+                <linearGradient id="heartGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#FF8FAB" />
+                  <stop offset="100%" stop-color="#FF6B8B" />
+                </linearGradient>
+              </defs>
+              <circle cx="60" cy="60" r="52" fill="#FFF0F5" stroke="#FFD1DC" stroke-width="3" />
+              <path
+                d="M60 88 C60 88 28 67 28 45 C28 34 37 26 47 26 C53.5 26 58 29.5 60 33.5 C62 29.5 66.5 26 73 26 C83 26 92 34 92 45 C92 67 60 88 60 88 Z"
+                fill="url(#heartGrad)"
+              />
+              <circle cx="45" cy="42" r="4" fill="#FFFFFF" opacity="0.55" />
+            </svg>
+          </div>
+          <span class="sparkle sparkle--1">✨</span>
+          <span class="sparkle sparkle--2">🌸</span>
+        </div>
+
+        <h1 class="romantic-title lock-title">¡Feliz Navidad, Licia!</h1>
+        <p class="lock-subtitle">Ingresa la contraseña</p>
+        <p class="lock-hint" id="pinHint">Pista: Nuestra fecha especial</p>
+
+        <!-- Indicadores de 4 corazoncitos -->
+        <div
+          class="pin-hearts"
+          id="pinHearts"
+          role="status"
+          aria-live="polite"
+          aria-label="Indicador de 4 dígitos"
+        >
+          <span class="pin-heart" data-index="0" aria-hidden="true">♡</span>
+          <span class="pin-heart" data-index="1" aria-hidden="true">♡</span>
+          <span class="pin-heart" data-index="2" aria-hidden="true">♡</span>
+          <span class="pin-heart" data-index="3" aria-hidden="true">♡</span>
+        </div>
+
+        <!-- Mensaje tierno de error -->
+        <p class="pin-error" id="pinError" role="alert" aria-live="assertive"></p>
+
+        <!-- Teclado numérico 3x4 -->
+        <div class="keypad" id="keypad" role="group" aria-label="Teclado numérico">
+          <button type="button" class="key-btn" data-key="1">1</button>
+          <button type="button" class="key-btn" data-key="2">2</button>
+          <button type="button" class="key-btn" data-key="3">3</button>
+          <button type="button" class="key-btn" data-key="4">4</button>
+          <button type="button" class="key-btn" data-key="5">5</button>
+          <button type="button" class="key-btn" data-key="6">6</button>
+          <button type="button" class="key-btn" data-key="7">7</button>
+          <button type="button" class="key-btn" data-key="8">8</button>
+          <button type="button" class="key-btn" data-key="9">9</button>
+          <button
+            type="button"
+            class="key-btn key-btn--action"
+            data-action="backspace"
+            aria-label="Borrar último dígito"
+            title="Borrar"
+          >
+            ⌫
+          </button>
+          <button type="button" class="key-btn" data-key="0">0</button>
+          <button
+            type="button"
+            class="key-btn key-btn--action"
+            data-action="clear"
+            aria-label="Limpiar todo"
+            title="Limpiar"
+          >
+            C
+          </button>
+        </div>
+
+        <!-- Botón principal de entrar -->
+        <button type="button" class="primary-btn enter-btn" id="enterBtn">
+          Entrar 💖
+        </button>
+
+        <p class="lock-signature">Con Mucho Amor, Brunito 💖</p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PANTALLA 2: MENÚ PRINCIPAL DE RECUERDOS
+         ========================================================= -->
+    <section
+      id="menuScreen"
+      class="screen menu-screen"
+      aria-label="Menú principal de recuerdos"
+      hidden
+    >
+      <header class="menu-header">
+        <div class="christmas-garland" aria-hidden="true">🎄 ✨ ❄️ 🎁 ❄️ ✨ 🎄</div>
+        <span class="menu-badge" id="menuBadge">Para Alicia • Feliz Navidad 🎅</span>
+        <h2 class="romantic-title menu-title">Nuestro Rincón Secreto</h2>
+        <p class="menu-welcome">
+          Cada tarjetita guarda un pedacito de nuestra historia. Elige un recuerdo para abrirlo 💕
+        </p>
+      </header>
+
+      <!-- Cuadrícula de las 10 tarjetas (se rellena dinámicamente desde script.js) -->
+      <div class="memories-grid" id="memoriesGrid"></div>
+
+      <footer class="menu-footer">
+        <button type="button" class="ghost-btn" id="lockAgainBtn">
+          🔒 Volver a bloquear
+        </button>
+      </footer>
+    </section>
+
+    <!-- =========================================================
+         PANTALLA 3 / MODAL DE CONTENIDO POR SECCIÓN
+         ========================================================= -->
+    <div
+      id="detailModal"
+      class="modal-overlay"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+      hidden
+    >
+      <article class="modal-card">
+        <div class="modal-topbar">
+          <button type="button" class="back-btn" id="closeModalBtn">
+            ← Volver al menú
+          </button>
+          <span class="modal-chip" id="modalIcon" aria-hidden="true">💌</span>
+        </div>
+
+        <header class="modal-header">
+          <p class="modal-date" id="modalDate"></p>
+          <h2 class="romantic-title modal-title" id="modalTitle"></h2>
+        </header>
+
+        <div class="modal-body" id="modalBody">
+          <!-- Carta o dedicatoria larga -->
+          <div class="letter-box" id="modalLetter"></div>
+
+          <!-- Bloque especial para música (solo visible en "Canción que me recuerda a ti") -->
+          <div class="music-box" id="modalMusicBox" hidden></div>
+
+          <!-- Galería opcional de fotos -->
+          <div class="photos-section" id="modalPhotosSection" hidden>
+            <h3 class="photos-heading">Nuestras fotitos 📸</h3>
+            <div class="photos-grid" id="modalPhotosGrid"></div>
+          </div>
+
+          <!-- Panel de edición (solo visible en modo Admin con PIN 0706) -->
+          <div class="admin-panel" id="adminPanel" hidden>
+            <h3 class="admin-panel__title">🛠️ Modo Admin: Editar recuerdo</h3>
+
+            <label class="admin-label" for="adminSubtitleInput">Subtítulo / Fecha</label>
+            <input type="text" id="adminSubtitleInput" class="admin-input" />
+
+            <label class="admin-label" for="adminLetterInput">Texto de la carta (separa párrafos con una línea vacía)</label>
+            <textarea id="adminLetterInput" class="admin-textarea" rows="5"></textarea>
+
+            <button type="button" class="primary-btn admin-save-btn" id="adminSaveTextBtn">
+              Guardar texto 💾
+            </button>
+
+            <!-- Editor de 3 canciones de Spotify (solo visible en la sección de canciones) -->
+            <div class="admin-songs-editor" id="adminSongsEditor" hidden></div>
+
+            <div class="admin-photo-add">
+              <label class="admin-label" for="adminPhotoFileInput">Agregar fotito desde tu dispositivo</label>
+              <input type="file" id="adminPhotoFileInput" class="admin-file-input" accept="image/*" />
+
+              <label class="admin-label" for="adminPhotoCaptionInput">Descripción de la foto (opcional)</label>
+              <input
+                type="text"
+                id="adminPhotoCaptionInput"
+                class="admin-input"
+                placeholder="Ej: Nuestro momento favorito 💕"
+              />
+
+              <button type="button" class="ghost-btn admin-add-photo-btn" id="adminAddPhotoBtn">
+                + Agregar foto 📸
+              </button>
+            </div>
+
+            <p class="admin-feedback" id="adminFeedback" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="primary-btn modal-back-bottom" id="closeModalBottomBtn">
+            Volver al menú 💕
+          </button>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
