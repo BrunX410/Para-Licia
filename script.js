@@ -32,12 +32,14 @@ const RECUERDOS = [
     subtitulo: "El inicio de todo • Día 1", // <-- Cambia por la fecha exacta
     carta: [
       "Todavía recuerdo con una sonrisa cada detalle de nuestro primer día. Desde el primer instante sentí que contigo el tiempo pasaba distinto, más bonito y más ligero.",
-      "No sabía todo lo que íbamos a vivir después, pero sí supe que quería seguir escuchando tu risa y conociendo cada pedacito de ti."
+      "No sabía todo lo que íbamos a vivir después, pero sí supe que quería seguir escuchando tu risa y conociendo cada pedacito de ti.",
+      "Ese dia en el parque sentí muchas cosas, desde emociones como felicidad hasta nervios y mas, pero al final del dia me senti lo mas feliz posible y la razón de esa felicidad eres tu"
     ],
     // Para usar tus propias fotos: coloca la ruta en `src` (ej: "fotos/primer-dia.jpg").
     // Si dejas `src: ""`, se mostrará un espacio elegante listo para tu foto.
     fotos: [
-      { src: "", caption: "Nuestro primer recuerdo juntos 💖" }
+      { src: "primer-dia-1.jpg", caption: "Nuestro primer día 💖" },
+      { src: "primer-dia-2.jpg", caption: "Tu sonrisa hermosa 🌸" }
     ]
   },
   {
@@ -47,7 +49,8 @@ const RECUERDOS = [
     subtitulo: "Mes 1 • Descubriéndonos",
     carta: [
       "Nuestro primer mes estuvo lleno de nervios bonitos, mensajes largos y esa emoción de esperar siempre el siguiente encuentro.",
-      "En apenas treinta días te convertiste en mi pensamiento favorito al despertar y en la última sonrisa antes de dormir."
+      "En apenas treinta días te convertiste en mi pensamiento favorito al despertar y en la última sonrisa antes de dormir.",
+      "Pasar el dia contigo fue muy divertido, vimos varios animales, recorrimos casi toda maracay y llegamos con bastante sueño a casa jajaja, de verdad, que hermoso fue estar contigo ese dia 💙"
     ],
     fotos: [
       { src: "", caption: "Un mes lleno de sonrisas 🌸" }
@@ -60,7 +63,8 @@ const RECUERDOS = [
     subtitulo: "Mes 2 • Más cerquita",
     carta: [
       "En el segundo mes ya teníamos nuestras propias bromas internas, nuestras costumbres y esa confianza tan linda que solo nace cuando hay cariño verdadero.",
-      "Me encantó ver cómo cada día me sentía más en casa cuando estaba a tu lado."
+      "Me encantó ver cómo cada día me sentía más en casa cuando estaba a tu lado.",
+      "Ese dia aprendi que aunque no todo este yendo bien, a tu lado las cosas se seguirán sintiendo mejor, porque tu apoyo y ayuda estara para mí cuando lo necesite"
     ],
     fotos: [
       { src: "", caption: "Momentos que guardo en el alma 🦋" }
