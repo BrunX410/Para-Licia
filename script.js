@@ -214,7 +214,6 @@ const adminSongsEditor = document.getElementById("adminSongsEditor");
 const bgMusic = document.getElementById("bg-music");
 const musicPlayPauseBtn = document.getElementById("musicPlayPauseBtn");
 const musicVolumeSlider = document.getElementById("musicVolumeSlider");
-const musicHint = document.getElementById("musicHint");
 const musicSpotifyBtn = document.getElementById("musicSpotifyBtn");
 const musicSpotifyWrap = document.getElementById("musicSpotifyWrap");
 
@@ -334,7 +333,7 @@ function actualizarCorazonesPin() {
 
 function actualizarBotonMusica() {
   if (!musicPlayPauseBtn || !bgMusic) return;
-  musicPlayPauseBtn.textContent = bgMusic.paused ? "▶" : "⏸";
+  musicPlayPauseBtn.textContent = bgMusic.paused ? "▶" : "❚❚";
 }
 
 function agregarDigito(digito) {
@@ -815,22 +814,12 @@ function inicializarEventos() {
   if (bgMusic && musicPlayPauseBtn && musicVolumeSlider) {
     bgMusic.volume = 0.2;
 
-    bgMusic.addEventListener("canplay", () => {
-      if (musicHint) musicHint.hidden = true;
-    });
-
-    bgMusic.addEventListener("error", () => {
-      if (musicHint) musicHint.hidden = false;
-    });
-
     musicPlayPauseBtn.addEventListener("click", () => {
       if (bgMusic.paused) {
         bgMusic
           .play()
           .then(() => actualizarBotonMusica())
-          .catch(() => {
-            if (musicHint) musicHint.hidden = false;
-          });
+          .catch(() => {});
       } else {
         bgMusic.pause();
         actualizarBotonMusica();

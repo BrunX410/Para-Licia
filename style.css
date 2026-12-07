@@ -1280,18 +1280,17 @@ body {
   top: 12px;
   left: 12px;
   z-index: 30;
-  width: 248px;
-  max-width: calc(100vw - 24px);
-  background: rgba(255, 249, 250, 0.72);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border: 1.5px solid var(--border-soft);
-  border-radius: 18px;
-  padding: 10px 12px;
-  box-shadow: var(--shadow-card);
+  max-width: 270px;
+  background: rgba(255, 249, 250, 0.78);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1.5px solid rgba(255, 133, 162, 0.35);
+  border-radius: 22px;
+  box-shadow: 0 8px 24px rgba(255, 107, 139, 0.14);
+  padding: 10px 14px;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 8px;
 }
 
 .music-panel__top {
@@ -1311,20 +1310,25 @@ body {
 }
 
 .music-panel__spotify-btn {
-  border: 1px solid var(--border-soft);
-  background: rgba(255, 255, 255, 0.85);
-  color: var(--coral-accent);
+  border: 1px solid rgba(255, 133, 162, 0.45);
+  background: #ffe4e1;
+  color: #ff4d79;
   font-family: var(--font-body);
   font-size: 0.7rem;
   font-weight: 700;
-  padding: 3px 8px;
+  padding: 3px 10px;
   border-radius: 999px;
   cursor: pointer;
   flex-shrink: 0;
+  transition: background 0.2s ease, transform 0.15s ease;
 }
 
 .music-panel__spotify-btn:hover {
-  background: var(--pink-blush);
+  background: #ffd1dc;
+}
+
+.music-panel__spotify-btn:active {
+  transform: scale(0.95);
 }
 
 .music-panel__controls {
@@ -1337,16 +1341,17 @@ body {
   width: 32px;
   height: 32px;
   border-radius: 50%;
-  border: none;
-  background: linear-gradient(135deg, #ff7c99, var(--coral-accent));
+  border: 1px solid rgba(255, 133, 162, 0.45);
+  background: linear-gradient(135deg, #ff85a2, #ffe4e1);
   color: #ffffff;
-  font-size: 0.85rem;
+  font-size: 0.78rem;
   cursor: pointer;
   display: flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  box-shadow: 0 3px 8px var(--coral-glow);
+  box-shadow: 0 3px 10px rgba(255, 107, 139, 0.22);
+  transition: transform 0.15s ease;
 }
 
 .music-panel__play-btn:active {
@@ -1355,23 +1360,13 @@ body {
 
 .music-panel__slider {
   width: 100%;
-  accent-color: var(--coral-accent);
+  accent-color: #ff6b8b;
   cursor: pointer;
-  height: 5px;
-}
-
-.music-panel__hint {
-  font-size: 0.68rem;
-  color: var(--text-muted);
-  line-height: 1.25;
-}
-
-.music-panel__hint[hidden] {
-  display: none !important;
+  height: 4px;
 }
 
 .music-panel__spotify-wrap {
-  margin-top: 4px;
+  margin-top: 2px;
   border-radius: 12px;
   overflow: hidden;
 }
@@ -1388,18 +1383,17 @@ body {
   top: 12px;
   left: 12px;
   z-index: 30;
-  width: 248px;
-  max-width: calc(100vw - 24px);
-  background: rgba(255, 249, 250, 0.72);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border: 1.5px solid var(--border-soft);
-  border-radius: 18px;
-  padding: 10px 12px;
-  box-shadow: var(--shadow-card);
+  max-width: 270px;
+  background: rgba(255, 249, 250, 0.78);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1.5px solid rgba(255, 133, 162, 0.35);
+  border-radius: 22px;
+  box-shadow: 0 8px 24px rgba(255, 107, 139, 0.14);
+  padding: 10px 14px;
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 8px;
 }
 
 .music-panel__top {
@@ -1419,20 +1413,25 @@ body {
 }
 
 .music-panel__spotify-btn {
-  border: 1px solid var(--border-soft);
-  background: rgba(255, 255, 255, 0.85);
-  color: var(--coral-accent);
+  border: 1px solid rgba(255, 133, 162, 0.45);
+  background: #ffe4e1;
+  color: #ff4d79;
   font-family: var(--font-body);
   font-size: 0.7rem;
   font-weight: 700;
-  padding: 3px 8px;
+  padding: 3px 10px;
   border-radius: 999px;
   cursor: pointer;
   flex-shrink: 0;
+  transition: background 0.2s ease, transform 0.15s ease;
 }
 
 .music-panel__spotify-btn:hover {
-  background: var(--pink-blush);
+  background: #ffd1dc;
+}
+
+.music-panel__spotify-btn:active {
+  transform: scale(0.95);
 }
 
 .music-panel__controls {
@@ -1445,16 +1444,17 @@ body {
   width: 32px;
   height: 32px;
   border-radius: 50%;
-  border: none;
-  background: linear-gradient(135deg, #ff7c99, var(--coral-accent));
+  border: 1px solid rgba(255, 133, 162, 0.45);
+  background: linear-gradient(135deg, #ff85a2, #ffe4e1);
   color: #ffffff;
-  font-size: 0.85rem;
+  font-size: 0.78rem;
   cursor: pointer;
   display: flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
-  box-shadow: 0 3px 8px var(--coral-glow);
+  box-shadow: 0 3px 10px rgba(255, 107, 139, 0.22);
+  transition: transform 0.15s ease;
 }
 
 .music-panel__play-btn:active {
@@ -1463,23 +1463,13 @@ body {
 
 .music-panel__slider {
   width: 100%;
-  accent-color: var(--coral-accent);
+  accent-color: #ff6b8b;
   cursor: pointer;
-  height: 5px;
-}
-
-.music-panel__hint {
-  font-size: 0.68rem;
-  color: var(--text-muted);
-  line-height: 1.25;
-}
-
-.music-panel__hint[hidden] {
-  display: none !important;
+  height: 4px;
 }
 
 .music-panel__spotify-wrap {
-  margin-top: 4px;
+  margin-top: 2px;
   border-radius: 12px;
   overflow: hidden;
 }
