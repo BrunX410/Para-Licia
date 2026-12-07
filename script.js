@@ -10,7 +10,7 @@
 // ==========================================================================
 // 1. CONFIGURACIÓN DEL PIN SECRETO (CAMBIA AQUÍ TU CLAVE DE 4 DÍGITOS)
 // ==========================================================================
-const PIN_CORRECTO = "1609"; // <-- Cambia estos 4 dígitos por tu fecha o clave especial
+const PIN_CORRECTO = "1608"; // <-- Cambia estos 4 dígitos por tu fecha o clave especial
 const PIN_ADMIN = "0706"; // <-- PIN de administrador para editar textos y agregar fotos
 const PIN_PISTA = "Pista: Nuestra fecha especial (DDMM)"; // <-- Texto de ayuda bajo "Ingresa la contraseña"
 const STORAGE_KEY = "para_alicia_recuerdos_v1";
