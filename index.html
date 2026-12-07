@@ -20,16 +20,56 @@
   <!-- Audio de fondo suave (coloca tu archivo musica-fondo.mp3 en esta carpeta) -->
   <audio id="bg-music" src="musica-fondo.mp3" loop preload="auto"></audio>
 
-  <!-- Botón flotante discreto para pausar/reanudar música de fondo -->
-  <button
-    type="button"
-    id="musicToggleBtn"
-    class="music-toggle-btn"
-    aria-label="Pausar o reanudar música de fondo"
-    title="Música de fondo"
-  >
-    🎵
-  </button>
+  <!-- Panel de control de música semitransparente (esquina superior izquierda) -->
+  <aside class="music-panel" id="musicPanel" aria-label="Control de música de fondo">
+    <div class="music-panel__top">
+      <span class="music-panel__title">🎄 All I Want for Christmas Is You</span>
+      <button
+        type="button"
+        id="musicSpotifyBtn"
+        class="music-panel__spotify-btn"
+        aria-expanded="false"
+        title="Abrir reproductor de Spotify"
+      >
+        Spotify
+      </button>
+    </div>
+
+    <div class="music-panel__controls">
+      <button
+        type="button"
+        id="musicPlayPauseBtn"
+        class="music-panel__play-btn"
+        aria-label="Reproducir o pausar música de fondo"
+      >
+        ▶
+      </button>
+      <input
+        type="range"
+        id="musicVolumeSlider"
+        class="music-panel__slider"
+        min="0"
+        max="1"
+        step="0.05"
+        value="0.2"
+        aria-label="Volumen de música de fondo"
+      />
+    </div>
+
+    <p class="music-panel__hint" id="musicHint">Sube musica-fondo.mp3 o usa Spotify</p>
+
+    <div class="music-panel__spotify-wrap" id="musicSpotifyWrap" hidden>
+      <iframe
+        src="https://open.spotify.com/embed/track/0bYg9bo50gSsH3LtXe2SQn?utm_source=generator&theme=0"
+        width="100%"
+        height="80"
+        frameborder="0"
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+        loading="lazy"
+        title="All I Want for Christmas Is You - Spotify"
+      ></iframe>
+    </div>
+  </aside>
 
   <!-- Fondo animado de corazones flotantes -->
   <div class="floating-hearts" id="floatingHearts" aria-hidden="true"></div>

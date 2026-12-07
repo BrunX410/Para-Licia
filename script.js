@@ -212,14 +212,17 @@ const adminFeedbackEl = document.getElementById("adminFeedback");
 const adminSongsEditor = document.getElementById("adminSongsEditor");
 
 const bgMusic = document.getElementById("bg-music");
-const musicToggleBtn = document.getElementById("musicToggleBtn");
+const musicPlayPauseBtn = document.getElementById("musicPlayPauseBtn");
+const musicVolumeSlider = document.getElementById("musicVolumeSlider");
+const musicHint = document.getElementById("musicHint");
+const musicSpotifyBtn = document.getElementById("musicSpotifyBtn");
+const musicSpotifyWrap = document.getElementById("musicSpotifyWrap");
 
 let pinIngresado = "";
 let intentoError = 0;
 let esAdmin = false;
 let recuerdoActualId = null;
-let musicaSilenciadaManualmente = false;
-let musicaIniciada = false;
+let estabaSonandoAntesDeCanciones = false;
 
 function cargarRecuerdosGuardados() {
   try {
@@ -330,29 +333,11 @@ function actualizarCorazonesPin() {
 }
 
 function actualizarBotonMusica() {
-  if (!musicToggleBtn || !bgMusic) return;
-  const pausada = bgMusic.paused || musicaSilenciadaManualmente;
-  musicToggleBtn.textContent = pausada ? "🔇" : "🎵";
-}
-
-function iniciarMusicaFondo() {
-  if (!bgMusic || musicaSilenciadaManualmente) return;
-  bgMusic.volume = 0.18;
-  if (bgMusic.paused) {
-    bgMusic
-      .play()
-      .then(() => {
-        musicaIniciada = true;
-        actualizarBotonMusica();
-      })
-      .catch(() => {
-        // Si el navegador bloquea o falta el archivo MP3, no lanza error en consola
-      });
-  }
+  if (!musicPlayPauseBtn || !bgMusic) return;
+  musicPlayPauseBtn.textContent = bgMusic.paused ? "▶" : "⏸";
 }
 
 function agregarDigito(digito) {
-  iniciarMusicaFondo();
   if (pinIngresado.length >= 4) return;
   pinIngresado += digito;
   pinErrorEl.textContent = "";
@@ -418,7 +403,6 @@ function cambiarPantalla(ocultarEl, mostrarEl) {
 }
 
 function desbloquearApp() {
-  iniciarMusicaFondo();
   pinErrorEl.textContent = "";
   if (menuBadgeEl) {
     menuBadgeEl.textContent = esAdmin
@@ -639,9 +623,12 @@ function abrirRecuerdo(recuerdo) {
   renderizarFotos(recuerdo.fotos);
 
   // Pausar música de fondo automáticamente al entrar a "Canciones que me recuerdan a ti" (id: 6)
-  if (recuerdo.id === 6 && bgMusic && !bgMusic.paused) {
-    bgMusic.pause();
-    actualizarBotonMusica();
+  if (recuerdo.id === 6 && bgMusic) {
+    estabaSonandoAntesDeCanciones = !bgMusic.paused;
+    if (!bgMusic.paused) {
+      bgMusic.pause();
+      actualizarBotonMusica();
+    }
   }
 
   if (adminPanel) {
@@ -713,8 +700,12 @@ function cerrarModal() {
     detailModal.hidden = true;
     // Detener audio o iframe si estaban reproduciéndose al cerrar
     modalMusicBox.textContent = "";
-    if (eraSeccionCanciones && musicaIniciada && !musicaSilenciadaManualmente) {
-      iniciarMusicaFondo();
+    if (eraSeccionCanciones && estabaSonandoAntesDeCanciones && bgMusic) {
+      estabaSonandoAntesDeCanciones = false;
+      bgMusic
+        .play()
+        .then(() => actualizarBotonMusica())
+        .catch(() => {});
     }
   }, 260);
 }
@@ -821,17 +812,41 @@ function inicializarEventos() {
     adminAddPhotoBtn.addEventListener("click", agregarFotoAdmin);
   }
 
-  if (musicToggleBtn && bgMusic) {
-    bgMusic.volume = 0.18;
-    musicToggleBtn.addEventListener("click", () => {
+  if (bgMusic && musicPlayPauseBtn && musicVolumeSlider) {
+    bgMusic.volume = 0.2;
+
+    bgMusic.addEventListener("canplay", () => {
+      if (musicHint) musicHint.hidden = true;
+    });
+
+    bgMusic.addEventListener("error", () => {
+      if (musicHint) musicHint.hidden = false;
+    });
+
+    musicPlayPauseBtn.addEventListener("click", () => {
       if (bgMusic.paused) {
-        musicaSilenciadaManualmente = false;
-        iniciarMusicaFondo();
+        bgMusic
+          .play()
+          .then(() => actualizarBotonMusica())
+          .catch(() => {
+            if (musicHint) musicHint.hidden = false;
+          });
       } else {
-        musicaSilenciadaManualmente = true;
         bgMusic.pause();
         actualizarBotonMusica();
       }
+    });
+
+    musicVolumeSlider.addEventListener("input", (event) => {
+      bgMusic.volume = Number(event.target.value);
+    });
+  }
+
+  if (musicSpotifyBtn && musicSpotifyWrap) {
+    musicSpotifyBtn.addEventListener("click", () => {
+      const abierto = !musicSpotifyWrap.hidden;
+      musicSpotifyWrap.hidden = abierto;
+      musicSpotifyBtn.setAttribute("aria-expanded", String(!abierto));
     });
   }
 
