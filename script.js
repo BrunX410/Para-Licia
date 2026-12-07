@@ -53,7 +53,8 @@ const RECUERDOS = [
       "Pasar el dia contigo fue muy divertido, vimos varios animales, recorrimos casi toda maracay y llegamos con bastante sueño a casa jajaja, de verdad, que hermoso fue estar contigo ese dia 💙"
     ],
     fotos: [
-      { src: "", caption: "Un mes lleno de sonrisas 🌸" }
+      { src: "primer-mes-1.jpg", caption: "Un mes lleno de sonrisas 🌸" },
+      { src: "primer-mes-2.jpg", caption: "Nuestras manitos juntas 💕" }
     ]
   },
   {
