@@ -211,10 +211,15 @@ const adminAddPhotoBtn = document.getElementById("adminAddPhotoBtn");
 const adminFeedbackEl = document.getElementById("adminFeedback");
 const adminSongsEditor = document.getElementById("adminSongsEditor");
 
+const bgMusic = document.getElementById("bg-music");
+const musicToggleBtn = document.getElementById("musicToggleBtn");
+
 let pinIngresado = "";
 let intentoError = 0;
 let esAdmin = false;
 let recuerdoActualId = null;
+let musicaSilenciadaManualmente = false;
+let musicaIniciada = false;
 
 function cargarRecuerdosGuardados() {
   try {
@@ -324,7 +329,30 @@ function actualizarCorazonesPin() {
   });
 }
 
+function actualizarBotonMusica() {
+  if (!musicToggleBtn || !bgMusic) return;
+  const pausada = bgMusic.paused || musicaSilenciadaManualmente;
+  musicToggleBtn.textContent = pausada ? "🔇" : "🎵";
+}
+
+function iniciarMusicaFondo() {
+  if (!bgMusic || musicaSilenciadaManualmente) return;
+  bgMusic.volume = 0.18;
+  if (bgMusic.paused) {
+    bgMusic
+      .play()
+      .then(() => {
+        musicaIniciada = true;
+        actualizarBotonMusica();
+      })
+      .catch(() => {
+        // Si el navegador bloquea o falta el archivo MP3, no lanza error en consola
+      });
+  }
+}
+
 function agregarDigito(digito) {
+  iniciarMusicaFondo();
   if (pinIngresado.length >= 4) return;
   pinIngresado += digito;
   pinErrorEl.textContent = "";
@@ -390,6 +418,7 @@ function cambiarPantalla(ocultarEl, mostrarEl) {
 }
 
 function desbloquearApp() {
+  iniciarMusicaFondo();
   pinErrorEl.textContent = "";
   if (menuBadgeEl) {
     menuBadgeEl.textContent = esAdmin
@@ -609,6 +638,12 @@ function abrirRecuerdo(recuerdo) {
   renderizarMusica(recuerdo.canciones);
   renderizarFotos(recuerdo.fotos);
 
+  // Pausar música de fondo automáticamente al entrar a "Canciones que me recuerdan a ti" (id: 6)
+  if (recuerdo.id === 6 && bgMusic && !bgMusic.paused) {
+    bgMusic.pause();
+    actualizarBotonMusica();
+  }
+
   if (adminPanel) {
     adminPanel.hidden = !esAdmin;
     if (esAdmin) {
@@ -670,6 +705,7 @@ function abrirRecuerdo(recuerdo) {
 
 function cerrarModal() {
   if (detailModal.hidden) return;
+  const eraSeccionCanciones = recuerdoActualId === 6;
   detailModal.classList.remove("is-open");
   document.body.style.overflow = "";
 
@@ -677,6 +713,9 @@ function cerrarModal() {
     detailModal.hidden = true;
     // Detener audio o iframe si estaban reproduciéndose al cerrar
     modalMusicBox.textContent = "";
+    if (eraSeccionCanciones && musicaIniciada && !musicaSilenciadaManualmente) {
+      iniciarMusicaFondo();
+    }
   }, 260);
 }
 
@@ -781,6 +820,35 @@ function inicializarEventos() {
   if (adminAddPhotoBtn) {
     adminAddPhotoBtn.addEventListener("click", agregarFotoAdmin);
   }
+
+  if (musicToggleBtn && bgMusic) {
+    bgMusic.volume = 0.18;
+    musicToggleBtn.addEventListener("click", () => {
+      if (bgMusic.paused) {
+        musicaSilenciadaManualmente = false;
+        iniciarMusicaFondo();
+      } else {
+        musicaSilenciadaManualmente = true;
+        bgMusic.pause();
+        actualizarBotonMusica();
+      }
+    });
+  }
+
+  // Si se hace clic dentro de cualquier iframe de Spotify, pausar la música de fondo
+  window.addEventListener("blur", () => {
+    setTimeout(() => {
+      if (
+        document.activeElement &&
+        document.activeElement.tagName === "IFRAME" &&
+        bgMusic &&
+        !bgMusic.paused
+      ) {
+        bgMusic.pause();
+        actualizarBotonMusica();
+      }
+    }, 0);
+  });
 
   detailModal.addEventListener("click", (event) => {
     if (event.target === detailModal) {

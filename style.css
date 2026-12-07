@@ -1271,3 +1271,69 @@ body {
   color: var(--coral-accent);
   text-align: center;
 }
+
+/* ==========================================================================
+   BOTÓN FLOTANTE DE MÚSICA DE FONDO (ESQUINA SUPERIOR DERECHA)
+   ========================================================================== */
+.music-toggle-btn {
+  position: fixed;
+  top: 14px;
+  right: 14px;
+  z-index: 30;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1.5px solid var(--border-soft);
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  box-shadow: var(--shadow-card);
+  font-size: 1.2rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.16s ease, background 0.2s ease;
+}
+
+.music-toggle-btn:hover {
+  background: var(--pink-blush);
+  transform: scale(1.06);
+}
+
+.music-toggle-btn:active {
+  transform: scale(0.94);
+}
+
+/* ==========================================================================
+   BOTÓN FLOTANTE DE MÚSICA DE FONDO (ESQUINA SUPERIOR DERECHA)
+   ========================================================================== */
+.music-toggle-btn {
+  position: fixed;
+  top: 14px;
+  right: 14px;
+  z-index: 30;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1.5px solid var(--border-soft);
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  box-shadow: var(--shadow-card);
+  font-size: 1.2rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.16s ease, background 0.2s ease;
+}
+
+.music-toggle-btn:hover {
+  background: var(--pink-blush);
+  transform: scale(1.06);
+}
+
+.music-toggle-btn:active {
+  transform: scale(0.94);
+}

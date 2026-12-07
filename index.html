@@ -17,6 +17,20 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <!-- Audio de fondo suave (coloca tu archivo musica-fondo.mp3 en esta carpeta) -->
+  <audio id="bg-music" src="musica-fondo.mp3" loop preload="auto"></audio>
+
+  <!-- Botón flotante discreto para pausar/reanudar música de fondo -->
+  <button
+    type="button"
+    id="musicToggleBtn"
+    class="music-toggle-btn"
+    aria-label="Pausar o reanudar música de fondo"
+    title="Música de fondo"
+  >
+    🎵
+  </button>
+
   <!-- Fondo animado de corazones flotantes -->
   <div class="floating-hearts" id="floatingHearts" aria-hidden="true"></div>
   <!-- Lluvia de corazones y copos de nieve para Nuestro Rincón Secreto -->
