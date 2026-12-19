@@ -138,8 +138,10 @@ const RECUERDOS = [
       "Cada momento contigo, por sencillo que parezca, se vuelve mágico solo porque estás tú."
     ],
     fotos: [
-      { src: "", caption: "Risas que no quiero olvidar jamás 😊" },
-      { src: "", caption: "Uno de mis días favoritos contigo 📷" }
+      { src: "mejores-momentos-1.jpg", caption: "Risas que no quiero olvidar jamás 😊" },
+      { src: "mejores-momentos-2.jpg", caption: "Uno de mis días favoritos contigo 📷" },
+      { src: "mejores-momentos-3.jpg", caption: "Momentos mágicos a tu lado ✨" },
+      { src: "mejores-momentos-4.jpg", caption: "Siempre feliz contigo 💖" }
     ]
   },
   {
