@@ -82,7 +82,7 @@ const RECUERDOS = [
       "Gracias por ser tan dulce, tan auténtica y por iluminar mis días con tu forma de ser."
     ],
     fotos: [
-      { src: "", caption: "Tres meses eligiéndote cada día 🌷" }
+      { src: "tercer-mes-1.jpg", caption: "Que hermosa pareja" }
     ]
   },
   {
