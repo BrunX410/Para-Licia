@@ -68,7 +68,8 @@ const RECUERDOS = [
       "Ese dia aprendi que aunque no todo este yendo bien, a tu lado las cosas se seguirán sintiendo mejor, porque tu apoyo y ayuda estara para mí cuando lo necesite"
     ],
     fotos: [
-      { src: "", caption: "Momentos que guardo en el alma 🦋" }
+      { src: "segundo-mes-1.jpg", caption: "muak" },
+      { src: "segundo-mes-2.jpg", caption: "eres la guerrera dragon" }
     ]
   },
   {
