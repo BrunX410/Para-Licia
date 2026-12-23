@@ -95,8 +95,8 @@ const RECUERDOS = [
       "Este pequeño rincón es solo una forma de recordarte cuánto te quiero y lo especial que eres para mí hoy y siempre."
     ],
     fotos: [
-      { src: "", caption: "4 meses contigo, mi lugar favorito 💕" },
-      { src: "", caption: "Por muchos meses más así ✨" }
+      { src: "cuarto-mes-1.jpg", caption: "4 meses contigo, mi lugar favorito 💕" },
+      { src: "cuarto-mes-2.jpg", caption: "Por muchos meses más así ✨" }
     ]
   },
   {
@@ -175,9 +175,7 @@ const RECUERDOS = [
       "Sueño con viajar juntos, conocer lugares nuevos, celebrar muchos aniversarios más y seguir sorprendiéndote como el primer día.",
       "Lo más bonito de mis sueños es que en todos apareces tú, sonriendo a mi lado. Te quiero muchísimo, Alicia."
     ],
-    fotos: [
-      { src: "", caption: "El futuro se ve hermoso contigo 🌟" }
-    ]
+    fotos: []
   }
 ];
 
