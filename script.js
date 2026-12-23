@@ -122,7 +122,7 @@ const RECUERDOS = [
       },
       {
         spotifyUrl: "https://open.spotify.com/intl-es/track/0pOZYYEJawmTAPtkzYKSa2?si=7bacbf77b02e498c",
-        dedicatoria: 'I just want to say one thing here, "We most be legendary ✨"',
+        dedicatoria: 'I just want to say one thing here, "We must be legendary ✨"',
         audioLocal: ""
       }
     ],
