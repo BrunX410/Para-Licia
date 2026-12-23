@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
@@ -11,11 +12,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
     href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Quicksand:wght@400;500;600;700&display=swap"
-    rel="stylesheet"
-  />
+    rel="stylesheet" />
 
   <link rel="stylesheet" href="style.css?v=1608" />
 </head>
+
 <body>
   <!-- Audio de fondo suave (coloca tu archivo musica-fondo.mp3 en esta carpeta) -->
   <audio id="bg-music" src="musica-fondo.mp3" loop preload="auto"></audio>
@@ -24,48 +25,26 @@
   <aside class="music-panel" id="musicPanel" aria-label="Control de música de fondo">
     <div class="music-panel__top">
       <span class="music-panel__title">🎄 All I Want for Christmas Is You</span>
-      <button
-        type="button"
-        id="musicSpotifyBtn"
-        class="music-panel__spotify-btn"
-        aria-expanded="false"
-        title="Abrir reproductor de Spotify"
-      >
+      <button type="button" id="musicSpotifyBtn" class="music-panel__spotify-btn" aria-expanded="false"
+        title="Abrir reproductor de Spotify">
         Spotify
       </button>
     </div>
 
     <div class="music-panel__controls">
-      <button
-        type="button"
-        id="musicPlayPauseBtn"
-        class="music-panel__play-btn"
-        aria-label="Reproducir o pausar música de fondo"
-      >
+      <button type="button" id="musicPlayPauseBtn" class="music-panel__play-btn"
+        aria-label="Reproducir o pausar música de fondo">
         ▶
       </button>
-      <input
-        type="range"
-        id="musicVolumeSlider"
-        class="music-panel__slider"
-        min="0"
-        max="1"
-        step="0.05"
-        value="0.2"
-        aria-label="Volumen de música de fondo"
-      />
+      <input type="range" id="musicVolumeSlider" class="music-panel__slider" min="0" max="1" step="0.05" value="0.2"
+        aria-label="Volumen de música de fondo" />
     </div>
 
     <div class="music-panel__spotify-wrap" id="musicSpotifyWrap" hidden>
-      <iframe
-        src="https://open.spotify.com/embed/track/0bYg9bo50gSsH3LtXe2SQn?utm_source=generator&theme=0"
-        width="100%"
-        height="80"
-        frameborder="0"
-        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-        loading="lazy"
-        title="All I Want for Christmas Is You - Spotify"
-      ></iframe>
+      <iframe src="https://open.spotify.com/embed/track/0bYg9bo50gSsH3LtXe2SQn?utm_source=generator&theme=0"
+        width="100%" height="80" frameborder="0"
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"
+        title="All I Want for Christmas Is You - Spotify"></iframe>
     </div>
   </aside>
 
@@ -85,7 +64,8 @@
       <circle cx="122" cy="54" r="22" fill="#FFE4E1" />
       <circle cx="122" cy="54" r="7" fill="#FF6B8B" opacity="0.7" />
       <circle cx="54" cy="122" r="18" fill="#F4ECFF" />
-      <path d="M165 40 L170 54 L184 55 L173 64 L176 78 L165 70 L154 78 L157 64 L146 55 L160 54 Z" fill="#FFE082" opacity="0.9" />
+      <path d="M165 40 L170 54 L184 55 L173 64 L176 78 L165 70 L154 78 L157 64 L146 55 L160 54 Z" fill="#FFE082"
+        opacity="0.9" />
     </svg>
 
     <!-- LADO IZQUIERDO CENTRO: Osito kawaii sosteniendo un corazón (~140px) -->
@@ -104,13 +84,19 @@
       <ellipse cx="47" cy="82" rx="8" ry="5" fill="#FFB3C6" opacity="0.75" />
       <ellipse cx="103" cy="82" rx="8" ry="5" fill="#FFB3C6" opacity="0.75" />
       <!-- Corazón sostenido -->
-      <path d="M75 138 C75 138 52 122 52 108 C52 100 59 95 66 95 C70 95 73 98 75 101 C77 98 80 95 84 95 C91 95 98 100 98 108 C98 122 75 138 75 138 Z" fill="#FF6B8B" opacity="0.9" />
+      <path
+        d="M75 138 C75 138 52 122 52 108 C52 100 59 95 66 95 C70 95 73 98 75 101 C77 98 80 95 84 95 C91 95 98 100 98 108 C98 122 75 138 75 138 Z"
+        fill="#FF6B8B" opacity="0.9" />
     </svg>
 
     <!-- LADO IZQUIERDO ABAJO: Corazones pastel flotantes y destellos -->
     <svg class="kawaii-svg pos-left-bot" viewBox="0 0 140 140">
-      <path d="M55 95 C55 95 20 71 20 47 C20 34 30 25 42 25 C49 25 53 29 55 34 C57 29 61 25 68 25 C80 25 90 34 90 47 C90 71 55 95 55 95 Z" fill="#FFB3C6" opacity="0.82" />
-      <path d="M100 118 C100 118 76 102 76 86 C76 77 83 71 91 71 C96 71 98 74 100 77 C102 74 104 71 109 71 C117 71 124 77 124 86 C124 102 100 118 100 118 Z" fill="#E8DBFA" opacity="0.9" />
+      <path
+        d="M55 95 C55 95 20 71 20 47 C20 34 30 25 42 25 C49 25 53 29 55 34 C57 29 61 25 68 25 C80 25 90 34 90 47 C90 71 55 95 55 95 Z"
+        fill="#FFB3C6" opacity="0.82" />
+      <path
+        d="M100 118 C100 118 76 102 76 86 C76 77 83 71 91 71 C96 71 98 74 100 77 C102 74 104 71 109 71 C117 71 124 77 124 86 C124 102 100 118 100 118 Z"
+        fill="#E8DBFA" opacity="0.9" />
       <circle cx="108" cy="34" r="5" fill="#FFE082" opacity="0.9" />
       <circle cx="28" cy="110" r="4" fill="#FF8FAB" opacity="0.75" />
     </svg>
@@ -167,11 +153,7 @@
     <!-- =========================================================
          PANTALLA 1: BLOQUEO CON PIN DE 4 DÍGITOS
          ========================================================= -->
-    <section
-      id="lockScreen"
-      class="screen screen--active lock-screen"
-      aria-label="Pantalla de bloqueo"
-    >
+    <section id="lockScreen" class="screen screen--active lock-screen" aria-label="Pantalla de bloqueo">
       <div class="lock-card">
         <!-- Espacio superior para ilustración o foto romántica -->
         <div class="lock-illustration" aria-hidden="true">
@@ -186,8 +168,7 @@
               <circle cx="60" cy="60" r="52" fill="#FFF0F5" stroke="#FFD1DC" stroke-width="3" />
               <path
                 d="M60 88 C60 88 28 67 28 45 C28 34 37 26 47 26 C53.5 26 58 29.5 60 33.5 C62 29.5 66.5 26 73 26 C83 26 92 34 92 45 C92 67 60 88 60 88 Z"
-                fill="url(#heartGrad)"
-              />
+                fill="url(#heartGrad)" />
               <circle cx="45" cy="42" r="4" fill="#FFFFFF" opacity="0.55" />
             </svg>
           </div>
@@ -200,13 +181,7 @@
         <p class="lock-hint" id="pinHint">Pista: Nuestra fecha especial</p>
 
         <!-- Indicadores de 4 corazoncitos -->
-        <div
-          class="pin-hearts"
-          id="pinHearts"
-          role="status"
-          aria-live="polite"
-          aria-label="Indicador de 4 dígitos"
-        >
+        <div class="pin-hearts" id="pinHearts" role="status" aria-live="polite" aria-label="Indicador de 4 dígitos">
           <span class="pin-heart" data-index="0" aria-hidden="true">♡</span>
           <span class="pin-heart" data-index="1" aria-hidden="true">♡</span>
           <span class="pin-heart" data-index="2" aria-hidden="true">♡</span>
@@ -227,23 +202,13 @@
           <button type="button" class="key-btn" data-key="7">7</button>
           <button type="button" class="key-btn" data-key="8">8</button>
           <button type="button" class="key-btn" data-key="9">9</button>
-          <button
-            type="button"
-            class="key-btn key-btn--action"
-            data-action="backspace"
-            aria-label="Borrar último dígito"
-            title="Borrar"
-          >
+          <button type="button" class="key-btn key-btn--action" data-action="backspace"
+            aria-label="Borrar último dígito" title="Borrar">
             ⌫
           </button>
           <button type="button" class="key-btn" data-key="0">0</button>
-          <button
-            type="button"
-            class="key-btn key-btn--action"
-            data-action="clear"
-            aria-label="Limpiar todo"
-            title="Limpiar"
-          >
+          <button type="button" class="key-btn key-btn--action" data-action="clear" aria-label="Limpiar todo"
+            title="Limpiar">
             C
           </button>
         </div>
@@ -260,12 +225,7 @@
     <!-- =========================================================
          PANTALLA 2: MENÚ PRINCIPAL DE RECUERDOS
          ========================================================= -->
-    <section
-      id="menuScreen"
-      class="screen menu-screen"
-      aria-label="Menú principal de recuerdos"
-      hidden
-    >
+    <section id="menuScreen" class="screen menu-screen" aria-label="Menú principal de recuerdos" hidden>
       <header class="menu-header">
         <div class="christmas-garland" aria-hidden="true">🎄 ✨ ❄️ 🎁 ❄️ ✨ 🎄</div>
         <span class="menu-badge" id="menuBadge">Para Alicia • Feliz Navidad 🎅</span>
@@ -288,14 +248,7 @@
     <!-- =========================================================
          PANTALLA 3 / MODAL DE CONTENIDO POR SECCIÓN
          ========================================================= -->
-    <div
-      id="detailModal"
-      class="modal-overlay"
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby="modalTitle"
-      hidden
-    >
+    <div id="detailModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
       <article class="modal-card">
         <div class="modal-topbar">
           <button type="button" class="back-btn" id="closeModalBtn">
@@ -329,7 +282,8 @@
             <label class="admin-label" for="adminSubtitleInput">Subtítulo / Fecha</label>
             <input type="text" id="adminSubtitleInput" class="admin-input" />
 
-            <label class="admin-label" for="adminLetterInput">Texto de la carta (separa párrafos con una línea vacía)</label>
+            <label class="admin-label" for="adminLetterInput">Texto de la carta (separa párrafos con una línea
+              vacía)</label>
             <textarea id="adminLetterInput" class="admin-textarea" rows="5"></textarea>
 
             <button type="button" class="primary-btn admin-save-btn" id="adminSaveTextBtn">
@@ -344,12 +298,8 @@
               <input type="file" id="adminPhotoFileInput" class="admin-file-input" accept="image/*" />
 
               <label class="admin-label" for="adminPhotoCaptionInput">Descripción de la foto (opcional)</label>
-              <input
-                type="text"
-                id="adminPhotoCaptionInput"
-                class="admin-input"
-                placeholder="Ej: Nuestro momento favorito 💕"
-              />
+              <input type="text" id="adminPhotoCaptionInput" class="admin-input"
+                placeholder="Ej: Nuestro momento favorito 💕" />
 
               <button type="button" class="ghost-btn admin-add-photo-btn" id="adminAddPhotoBtn">
                 + Agregar foto 📸
@@ -369,6 +319,7 @@
     </div>
   </main>
 
-  <script src="script.js?v=1608-2"></script>
+  <script src="script.js?v=1608-3"></script>
 </body>
+
 </html>

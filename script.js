@@ -13,7 +13,7 @@
 const PIN_CORRECTO = "1608"; // <-- Cambia estos 4 dígitos por tu fecha o clave especial
 const PIN_ADMIN = "0706"; // <-- PIN de administrador para editar textos y agregar fotos
 const PIN_PISTA = "Pista: Nuestra fecha especial (DDMM)"; // <-- Texto de ayuda bajo "Ingresa la contraseña"
-const STORAGE_KEY = "para_alicia_recuerdos_v1";
+const STORAGE_KEY = "para_alicia_recuerdos_v2";
 
 const MENSAJES_ERROR_PIN = [
   "Mmm, ese no es nuestro código secreto 🥺💕",
@@ -111,18 +111,18 @@ const RECUERDOS = [
     // La página los convertirá automáticamente en reproductores con portada.
     canciones: [
       {
-        spotifyUrl: "https://open.spotify.com/track/4cOdK2wGLETKBW3PvgPWqT6",
-        dedicatoria: "Canción #1: Cada vez que la escucho me acuerdo de tu sonrisa y de lo feliz que me haces, Licia. 💕",
+        spotifyUrl: "https://open.spotify.com/intl-es/track/6zk4lFEYIWs1UZZ03NVetT?si=d9b5bf55140a4a7c",
+        dedicatoria: 'Nuestra primera canción que se sintio de "nosotros" y aparte, una de nuestras primeras bromas internas',
         audioLocal: ""
       },
       {
-        spotifyUrl: "",
-        dedicatoria: "Canción #2: Esta melodía siempre me hace pensar en nuestros momentos juntos. 🌸",
+        spotifyUrl: "https://open.spotify.com/intl-es/track/4llK75pXNWZz6KAho2Gp16?si=ffc712b9a3774001",
+        dedicatoria: "Esta melodía siempre me hace pensar en nuestros momentos juntos. 🌸",
         audioLocal: ""
       },
       {
-        spotifyUrl: "",
-        dedicatoria: "Canción #3: Porque contigo hasta la música suena más bonita. ✨",
+        spotifyUrl: "https://open.spotify.com/intl-es/track/0pOZYYEJawmTAPtkzYKSa2?si=7bacbf77b02e498c",
+        dedicatoria: 'I just want to say one thing here, "We most be legendary ✨"',
         audioLocal: ""
       }
     ],
@@ -473,7 +473,7 @@ function renderizarMenu() {
 // ==========================================================================
 function convertirSpotifyEmbed(url) {
   if (!url || typeof url !== "string") return "";
-  const match = url.trim().match(/open\.spotify\.com\/(?:intl-[a-z]+\/)?(?:embed\/)?(track|album|playlist)\/([a-zA-Z0-9]+)/i);
+  const match = url.trim().match(/open\.spotify\.com\/(?:intl-[a-z-]+\/)?(?:embed\/)?(track|album|playlist)\/([a-zA-Z0-9]+)/i);
   if (!match) return "";
   return `https://open.spotify.com/embed/${match[1].toLowerCase()}/${match[2]}?utm_source=generator&theme=0`;
 }
